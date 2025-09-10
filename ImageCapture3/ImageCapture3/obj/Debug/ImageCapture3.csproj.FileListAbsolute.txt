@@ -1,0 +1,12 @@
+F:\ChuongTrinhCsharp\ImageCapture3\ImageCapture3\bin\Debug\ImageCapture3.exe.config
+F:\ChuongTrinhCsharp\ImageCapture3\ImageCapture3\bin\Debug\ImageCapture3.exe
+F:\ChuongTrinhCsharp\ImageCapture3\ImageCapture3\bin\Debug\ImageCapture3.pdb
+F:\ChuongTrinhCsharp\ImageCapture3\ImageCapture3\obj\Debug\ImageCapture3.csprojResolveAssemblyReference.cache
+F:\ChuongTrinhCsharp\ImageCapture3\ImageCapture3\obj\Debug\ImageCapture3.Form1.resources
+F:\ChuongTrinhCsharp\ImageCapture3\ImageCapture3\obj\Debug\ImageCapture3.Properties.Resources.resources
+F:\ChuongTrinhCsharp\ImageCapture3\ImageCapture3\obj\Debug\ImageCapture3.csproj.GenerateResource.Cache
+F:\ChuongTrinhCsharp\ImageCapture3\ImageCapture3\obj\Debug\ImageCapture3.exe
+F:\ChuongTrinhCsharp\ImageCapture3\ImageCapture3\obj\Debug\ImageCapture3.pdb
+E:\ChuongTrinhCsharp\ImageCapture3\ImageCapture3\bin\Debug\ImageCapture3.exe.config
+E:\ChuongTrinhCsharp\ImageCapture3\ImageCapture3\obj\Debug\ImageCapture3.exe
+E:\ChuongTrinhCsharp\ImageCapture3\ImageCapture3\obj\Debug\ImageCapture3.pdb
